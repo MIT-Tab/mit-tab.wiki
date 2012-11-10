@@ -1,3 +1,3 @@
-* [How to Run a Tournament Using MIT-TAB](How To Run a Tournament)
-* [Setting Up MIT-TAB Locally](Local Setup)
-* [Hacking On MIT-TAB](Hacking)
+* [How to Run a Tournament Using MIT-TAB](wiki/How To Run a Tournament)
+* [Setting Up MIT-TAB Locally](wiki/Local Setup)
+* [Hacking On MIT-TAB](wiki/Hacking)
