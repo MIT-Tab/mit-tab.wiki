@@ -6,9 +6,10 @@ Below is a comprehensive listing of MIT-TAB's Tab Policy.  Many of these are con
 # Pairing
 ***
 ### Pullups
-* Pull up from the bottom of the bracket and pair in by speaks
+* Pull up from the bottom of the next lowest bracket by win-loss ratio, and pair in by speaks.
 * No team will be the pulled up more than once.
 * No team will be pulled up more than one bracket.
+* No team will debate the pullup more than once.
 
 ### Forfeits
 * Winning teams get average speaks and ranks that are recalculated with every round.
