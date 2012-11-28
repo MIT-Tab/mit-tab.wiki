@@ -38,14 +38,14 @@ MIT-TAB attempts to preserve the following constraints in order of severity.  Th
 2. You will not hit the pullup more than once. (penalty = 10,000)
 3. You will not hit someone from your school. (penalty = 1,000)
 4. No team shall have 4+ govs or 5+ opps. (penalty = 100 for 4+ govs, and 10 for 5+ opps)
-5. Power pairing will be preserved as much as possible (penalty = the difference between the optimal power pairing positions of the teams in the pairing and where they actually are)
+5. Power pairing will be preserved as much as possible, in general high speaking teams will debate low speaking teams within the same bracket (penalty = the difference between the optimal power pairing positions of the teams in the pairing and where they actually are)
 
 # Judge Assignment
 * In round 1, highest ranked judges are assigned to rounds in the following order:
-1. Rounds containing a full-seed
-2. Rounds containing a half-seed
-3. Rounds containing a free-seed
-4. Rounds containing only un-seeded teams
+  1. Rounds containing a full-seed
+  2. Rounds containing a half-seed
+  3. Rounds containing a free-seed
+  4. Rounds containing only un-seeded teams
 * In all other rounds, highest ranked judges are assigned to the rounds with the highest speaking teams, respecting scratches. Paneling is not currently supported but I'm working on it.
 
 # Rankings
