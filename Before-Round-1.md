@@ -1,0 +1,18 @@
+Before Round 1 on your tournament day you need to enter scratches as you find them, check in judges and teams, adjust registration as needed, and pair the first round.
+
+# Entering Scratches
+School Scratch: Navigate to the judge page in question, and then add an affiliation with the school you would like them to be scratched from.  Whenever you pair a round the scratches will be automatically generated and you will be able to view them from the scratch view.  Do not worry if they don't show up in the scratches view prior to pairing.
+
+Team Scratch: Navigate to either the judge page or team page, click on the "Scratches for <Name>" button at the bottom of the page.  Then click the "Add Scratch" button.  This workflow for judges is shown below:
+First click "Scratches for <Name>"
+[[judge_view_scratches.png]]
+Then click "Add Scratch" at the bottom of the page
+[[judge_add_scratch.png]]
+
+# Judge/Team Check Ins
+For judges, you should check them in for the rounds that they can judge during.  Some tab staffs like to make judges check in every round, others take them down at the start.  Either way, the judge will only be paired into the round if they are checked into the round.
+[[judge_view_checkins.png]]
+
+Unlike judges you cannot check a team into certain rounds but not others ahead of time. Every time before pairing any teams that are "Checked in" will be paired in and any that are not "Checked in" will be given a "No Show" loss. For the purposes of tabbing this is a loss, with both speakers receiving 0s for speaks and ranks of 7.
+
+# Pairing the First Round
