@@ -9,6 +9,7 @@ Before you begin you will need to have the server set up so that you can access 
 # Entering Registration Information
 From the home page you can add and view all _Schools, Judges, Teams, Debaters, and Rooms_.  To enter information quickly, you should have multiple people reading through your registration information and entering it into the program at any given moment.
 
+[[list_add_bar.png]]
 ### Schools
 1. Name - Name of the school, e.g. "Yale"
 
