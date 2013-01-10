@@ -1,3 +1,5 @@
+Before your tournament you will need to set up the program and enter all of your information into it.  You need to do this once, and then the rest of the tournament it should "just work".
+
 # Setting up the Server
 Before you begin you will need to have the server set up so that you can access it. You can either contact jolynch@mit.edu and he will set it up for you or you can run the code base locally and run your own server.  Either way you will need to set the passwords for the following users:
 
