@@ -1,4 +1,4 @@
-Before Round 1 on your tournament day you need to enter scratches as you find them, check in judges and teams, adjust registration as needed, and pair the first round.
+Before Round 1 on your tournament day you need to enter scratches as teams check in, check in judges and teams, adjust registration as needed, and pair the first round.  All of this can be done very quickly if you split up the tasks and have multiple people working on them (i.e. multiple people entering scratches).
 
 # Entering Scratches
 School Scratch: Navigate to the judge page in question, and then add an affiliation with the school you would like them to be scratched from.  Whenever you pair a round the scratches will be automatically generated and you will be able to view them from the scratch view.  Do not worry if they don't show up in the scratches view prior to pairing.
