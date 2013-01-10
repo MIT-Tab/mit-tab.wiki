@@ -6,7 +6,7 @@ To run a tournament using MIT-TAB, you need to do the following:
     * [Before Your Tournament](Before Your Tournament)
         * Setting up the server
         * Entering registration information
-    * Before Round 1
+    * [Before Round 1](Before Round 1)
         * Entering Scratches
         * Judge/Team Check Ins
         * Pairing the First Round
