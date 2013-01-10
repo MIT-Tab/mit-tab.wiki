@@ -3,7 +3,7 @@ To run a tournament using MIT-TAB, you need to do the following:
 1. Contact jolynch@mit.edu so that he can setup the server for your tournament date.
 2. Read the following sections of the wiki:
     * [MIT-TAB Tab Policy](Tab Policy)
-    * Before Your Tournament
+    * [Before Your Tournament](Before Your Tournament)
         * Setting up the server
         * Entering registration information
     * Before Round 1
