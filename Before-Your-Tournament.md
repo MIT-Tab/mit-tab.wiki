@@ -35,3 +35,15 @@ From the home page you can add and view all _Schools, Judges, Teams, Debaters, a
 ### Rooms
 1. Name - Name of the room.
 2. Rank -  A number from 0.0 - 99.99 that represents the relative ranking of this room.  Higher is a "better" room, and higher ranked rooms will be paired in before other rooms.  **You can use ranks to "check out" a room by changing rooms that you don't want to use to 0**
+
+# Backing Up
+MIT-TAB supports the concept of "backups" which allow you to create full backups of the state of your tournament at any given moment.  Treat your tournament like a final paper: save early, and save often.  That way if you ever need to restore, you have lots of options.
+
+You will automatically get backups before and after each pairing event, labeled with the round number.  If you manually backup a timestamp will be appended to the name so that you can tell which is which.  Eventually we plan to support arbitrary naming, but that is not ready yet.  
+
+Use cases:
+
+1. You pair a round but need to re-pair because teams showed up that were checked out, or a bunch of judges show up late, etc ...
+
+2. If you download the backups it can also serve as a crash prevention system.  If for whatever reason your server goes down, you can start up your tournament on another computer using the downloaded backup file.
+
