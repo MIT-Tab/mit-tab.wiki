@@ -11,7 +11,7 @@ To run a tournament using MIT-TAB, you need to do the following:
         * Entering Scratches
         * Judge/Team Check Ins
         * Pairing the First Round
-    * After Round 1
+    * [After Round 1](After Round 1)
         * Entering ballots
         * Pairing the next Round
     * After In-Rounds
