@@ -5,7 +5,7 @@ After pairing a round, you will mostly be dealing with the current round's pairi
 [[result_entry_colored.png]]
 
 * Red: These areas show you basic information about the government and opposition teams.  Use this to quickly check if the pairings make sense.
-* Yellow: This is where you click to enter results for that round.  Possible results are
+* Yellow: This is where you click to enter results for that round.  Note that whenever entering forfeit wins or losses, enter speaks **of zero** and assign ranks arbitrarily.  The program will do the right thing. Possible results are
   1. Gov/Opp win: The government or opposition team won outright, this is 99% of results.
   2. Gov/Opp win via forfeit: The government or opposition team won via a forfeit, e.g. their opponents did not show up.  The winning team will get average speaks and ranks for the round and the losing team will get speaks of zero and ranks of 7.  You can manually assign the losing team speaks greater than zero if you don't want to totally tank their speaks, but they will continue to get ranks of 7 (this is potentially changing going forwards).
   3. All Drop: Both teams lose the round. Everyone gets speaks of zero and ranks of 7.  Use this for when both teams don't show up.
