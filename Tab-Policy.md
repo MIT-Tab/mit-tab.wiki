@@ -13,7 +13,7 @@ You can find both a copy and paste tab policy for your tournament below, as well
         d. Teams will not compete more than three times on the government side of a round.
         e. Teams will not compete more than four times on the opposition side of a round
 
-    3. Should a bracket contain an odd number of teams, a team will be pulled up from the bottom of the bracket below and paired within the higher bracket on the basis of speaker points. No team will be pulled up more than once. Should the bottom bracket contain an odd number of teams, the lowest speaking team will be given a bye. First round, a random unseeded team will receive the bye if necessary. A first round bye will be paired into the middle of the 1-0 bracket for round two.
+    3. Should a bracket contain an odd number of teams, a team will be pulled up from the bottom of the bracket below and paired within the higher bracket on the basis of speaker points. No team will be pulled up more than once. Should the bottom bracket contain an odd number of teams, the lowest speaking team will be given a bye. First round, a random team will receive the bye if necessary. A first round bye will be paired into the middle of the 1-0 bracket for round two.
 
     4. Ironmen will be awarded a separate score for each of their speeches and will receive the average of these two scores for their overall total, and may receive speaker awards. A team which consisted of an ironman for one round may break if the partner was absent for an excellent reason; other teams which had an ironman round may not. Debaters who do not take part in all five rounds may not receive speaker awards.
 
@@ -30,12 +30,12 @@ You can find both a copy and paste tab policy for your tournament below, as well
         VIII. Opposition Strength
         IX. Computer-generated coin flip
 
-    7. In outrounds, rounds will be paired by seeding. If the teams in an outround have hit during inrounds, their sides are locked; if not, the team which has had more rounds on side Gov (including in outrounds) gets to choose its side (“Gov Choice”). If both teams have had an equal number of Gov rounds, the winner of a coin flip may decide its side.
+    7. In outrounds, rounds will be paired by seeding. If the teams in an outround have hit during inrounds, their sides are locked; if not, the team which has had more rounds on side Gov including outrounds will be Opp; this is equivalent to normal in round balancing. If both teams have had an equal number of Gov rounds, the winner of a coin flip may decide its side.
 
     8. All adjudication in outrounds will require an explicit written reason for decision (RFD) from each    judge.
 
 
-Below is a comprehensive listing of MIT-TAB's Tab Policy.  Many of these are configurable, especially the constraints within brackets, so if you need something special just let me know.
+Below is a comprehensive listing of MIT-TAB program's Tab Policy.  Many of these are configurable, especially the constraints within brackets, so if you need something special just let me know.
 
 **Note that anything in *italics* are encouraged tab policy that is not currently implemented by the program.**
 
