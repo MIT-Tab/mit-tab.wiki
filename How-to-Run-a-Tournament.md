@@ -23,3 +23,5 @@ To run a tournament using MIT-TAB, you need to do the following:
     * Common Issues
         * Teams/Judges don't show up.
         * Scratches are wrong.
+        * Judge Rankings
+
