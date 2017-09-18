@@ -12,4 +12,4 @@ Running your tournament:
  - [Pairing a round](wiki/Running-a-Tournament#pairing-the-next-round)
  - [Entering results from a round](wiki/Running-a-Tournament#entering-results)
  - [Back-ups](wiki/Running-a-Tournament#backing-up)
- - [Removing teams, judges or rooms]()
+ - [Removing teams, judges or rooms](wiki/Running-a-Tournament#removing-teams-rooms-and-judges)
