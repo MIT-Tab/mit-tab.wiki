@@ -1,11 +1,5 @@
 Before your tournament you will need to set up the program and enter all of your information into it.  You need to do this once, and then the rest of the tournament it should "just work".
 
-# Setting up the Server
-Before you begin you will need to have the server set up so that you can access it. You can either contact jolynch@mit.edu and he will set it up for you or you can run the code base locally and run your own server.  Either way you will need to set the passwords for the following users:
-
-1. tab - The tab director of the tournament.  This user has permissions to change literally anything and everything including pairing rounds, restoring from backups, etc ...
-2. entry - The data entry login.  This user has permissions to enter round results, add teams, add debaters, etc ...
-
 # Entering Registration Information
 From the home page you can add and view all _Schools, Judges, Teams, Debaters, and Rooms_.  To enter information quickly, you should have multiple people reading through your registration information and entering it into the program at any given moment.
 
