@@ -9,6 +9,7 @@ Preparing for round 1:
  - [Checking in Teams & Judges](wiki/Before-Round-1#judgeteam-check-ins)
 
 Running your tournament:
+ - [Entering results from a round]()
  - [How to pair a round]()
  - [Back-ups](wiki/Running-a-Tournament#backing-up)
  - [Removing teams, judges or rooms]()
