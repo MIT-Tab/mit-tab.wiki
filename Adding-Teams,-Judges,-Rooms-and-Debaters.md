@@ -1,4 +1,4 @@
-There are two ways to enter teams, judges, rooms, and debaters: [Manually entering individually](wiki/Adding-Teams,-Judges,-Rooms-and-Debaters#manual-data-entry) or [importing data in batches](wiki/Adding-Teams,-Judges,-Rooms-and-Debaters#batch-data-import). In most cases, the batch import is probably easier. However, you may need to enter data manually to add one or two teams at a time, or to fix any errors that may have occurred when importing data in bulk.
+There are two ways to enter teams, judges, rooms, and debaters: [Manually entering individually](#manual-data-entry) or [importing data in batches](#batch-data-import). In most cases, the batch import is probably easier. However, you may need to enter data manually to add one or two teams at a time, or to fix any errors that may have occurred when importing data in bulk.
 
 # Batch Data Import
 
