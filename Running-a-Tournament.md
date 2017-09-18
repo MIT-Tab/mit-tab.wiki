@@ -36,3 +36,28 @@ Use cases:
 1. You pair a round but need to re-pair because teams showed up that were checked out, or a bunch of judges shows up late, etc ...
 
 2. If you download the backups it can also serve as a crash prevention system.  If for whatever reason your server goes down, you can start up your tournament on another computer using the downloaded backup file.
+
+# Removing Teams, Rooms and Judges
+
+Throughout a tournament, you may have to remove a room, drop a team, etc. **It is important to do all of this properly. Deleting judges, rooms, or debaters incorrectly may remove results from rounds with those judges/teams/rooms**.
+
+**NOTE:** You will never have to remove a debater if there is still another debater on the team. Just enter the results as an iron-person round.
+
+### Removing a team
+
+To remove a team, simply uncheck the "Checked in" checkbox at the bottom of the team's detail page. Simply re-check this to add them back in
+
+![Removing a team](https://i.imgur.com/a/SpfYb.png)
+
+### Removing a judge
+
+To remove a judge, uncheck the "Checked in for Round _" checkbox for each round that you want to check them out for.
+
+![Removing a judge](https://i.imgur.com/40wWLU4.png)
+
+### Removing a room
+
+To remove a room, set its rank to 0. You must have enough rooms with a non-zero ranking for this to work.
+
+![Removing a room](https://i.imgur.com/a/rEjo3.png)
+
