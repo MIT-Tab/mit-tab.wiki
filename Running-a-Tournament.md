@@ -59,5 +59,5 @@ To remove a judge, uncheck the "Checked in for Round _" checkbox for each round 
 
 To remove a room, set its rank to 0. You must have enough rooms with a non-zero ranking for this to work.
 
-![Removing a room](https://i.imgur.com/a/rEjo3.png)
+![Removing a room](https://i.imgur.com/FeaKOMu.png)
 
