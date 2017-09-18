@@ -1,4 +1,4 @@
-In order to run mit-tab for your tournament, it has to be accessible to all of your competitors on the internet. The MIT-Tab Deploy application handles that process.
+In order to run mit-tab for your tournament, it has to be accessible to all of your competitors on the internet. The [MIT-Tab Deploy application](https://github.com/benmusch/mit-tab handles that process.
 
 To set up a tournament, visit [nu-tab.com/tournaments/new](http://nu-tab.com/tournaments/new). The form is pretty self-explanatory. You'll receive an email once the initialization process is completed.
 
