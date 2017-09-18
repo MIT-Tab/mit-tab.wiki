@@ -4,6 +4,8 @@
 Setting up your tournament
  - [Adding teams, rooms, judges, and debaters]()
  - [Adding scratches]()
+ - [MIT-Tab default tab policy]()
 
-Preparing for round 1
-After each round
+[Preparing for round 1]()
+
+[After each round]()
