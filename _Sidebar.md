@@ -1,4 +1,3 @@
-[Intro]()
 [Setting up your server]()
 
 Setting up your tournament
