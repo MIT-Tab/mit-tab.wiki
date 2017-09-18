@@ -5,7 +5,7 @@ Setting up your tournament:
  - [MIT-Tab default tab policy](wiki/Tab-Policy)
 
 Preparing for round 1:
- - [Entering scratches]()
+ - [Entering scratches](wiki/Before-Round-1#entering-scratches)
  - [Checking in Teams & Judges]()
 
 [During the tournament]()
