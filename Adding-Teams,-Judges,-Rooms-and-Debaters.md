@@ -1,6 +1,6 @@
 There are two ways to enter teams, judges, rooms, and debaters: Manually entering individually or importing data in batches. In most cases, the batch import is probably easier. However, you may need to enter data manually to add one or two teams at a time, or to fix any errors that may have occurred when importing data in bulk.
 
-## Batch Data Import
+# Batch Data Import
 
 To import data in bulk: First, navigate to the "File Data Upload" link under the "Admin" section of the navigation menu:
 
@@ -30,16 +30,14 @@ Here is the format of the .xlsx file:
 
 ### Judges
 
-Judge's Name
-Judge's Rank (Decimial Value from 0-100)
-Judge's Phone Number (can be blank)
-Judge's Provider (can be blank)
-Affiliated schools, one per column, using as many additional columns as needed
+| Name* | Rank* (Decimal, 0-100) | Phone Number | Phone Provider | Afiliated Schools (fill in any number of columns, one per school) |
+|-------|------------------------|--------------|----------------|-------------------------------------------------------------------|
+|       |                        |              |                |                                                                   |
 
 ### Rooms
 
-Room Name
-Room Rank (Decimal Value from 0-100)
-The first row is assumed to be a header row - it will not be read
+| Name* | Rank* (Decimal, 0-100) |
+|-------|------------------------|
+|       |                        |
 
-## Manual Data Entry
+# Manual Data Entry
