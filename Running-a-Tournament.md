@@ -16,10 +16,14 @@ After pairing a round, you will mostly be dealing with the current round's pairi
 * Blue: This is where you click to edit the round in the administration interface.  From that interface you can change anything you want about the round, e.g. which teams are debating, which judge is judging, which room the debate is in, etc ...  Note that you can also drag and drop judges around as well as teams from the pairing view, but only within the pairing (i.e. you can't drag a judge that wasn't paired in into the pairing, you can make this change from the admin interface, however).  Please do not delete rounds unless you also delete the corresponding Round Stats (viewable from the admin interface) for the debaters in that round.  You really should not need to ever delete a round, the various options for the results of a round should be sufficient. 
 
 # Pairing the Next Round
-Once all rounds have been entered, you should see the following when you hit "Prepare Next Pairing":
+
+To pair a round, navigate to `/pairings/status/` and hit "Prepare Next Round". For any round after round 1, make sure that all results have been entered. After that, you should see this page:
+
 [[pairing_checks.png]]
 
 This signals that it is safe to pair the round.  Backups before and after the pairing will automatically be created for you and labeled with the round number in case you need to restore from backups due to a pairing error.
+
+Afterwards, hit the "Assign Judges" button to pair judges into the rounds.
 
 # Backing Up
 
