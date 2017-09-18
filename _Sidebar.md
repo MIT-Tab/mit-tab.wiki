@@ -1,4 +1,4 @@
-[Setting up your server]()
+[Setting up your server](wiki/Setting-up-your-server)
 
 Setting up your tournament
  - [Adding teams, rooms, judges, and debaters]()
