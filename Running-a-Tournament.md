@@ -1,10 +1,10 @@
 This document will cover anything you need to do after all the teams, judges, and rooms are registered and checked in.
 
+For each round after round 1, you need to enter results, make sure you have enough judges, and pair the next round. **Having multiple people logged in and entering result information and checking that information makes your tournament run significantly better (faster and more accurate).** It is **highly** advised that you do this.
+
 # Entering Results
 
-For each round after round 1, you need to enter results, make sure you have enough judges, and pair the next round.  Having multiple people logged in and entering result information and checking that information makes your tournament run significantly better (faster and more accurate).  It is **highly** advised that you do this.
-
-After pairing a round, you will mostly be dealing with the current round's pairing view located at /pairings/status/, e.g. http://mit-tab.xvm.mit.edu/pairings/status/.   This is kind of the control center for the whole tournament, and you can change pretty much anything from this view.  The areas of importance are shown below:
+After pairing a round, you will mostly be dealing with the current round's pairing view located at `/pairings/status/`. This is kind of the control center for the whole tournament, and you can change pretty much anything from this view.  The areas of importance are shown below:
 [[result_entry_colored.png]]
 
 * Red: These areas show you basic information about the government and opposition teams.  Use this to quickly check if the pairings make sense.
