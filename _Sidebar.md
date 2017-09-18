@@ -6,6 +6,6 @@ Setting up your tournament:
 
 Preparing for round 1:
  - [Entering scratches](wiki/Before-Round-1#entering-scratches)
- - [Checking in Teams & Judges]()
+ - [Checking in Teams & Judges](wiki/Before-Round-1#judgeteam-check-ins)
 
 [During the tournament]()
