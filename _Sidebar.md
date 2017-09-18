@@ -9,7 +9,7 @@ Preparing for round 1:
  - [Checking in Teams & Judges](wiki/Before-Round-1#judgeteam-check-ins)
 
 Running your tournament:
- - [Pairing a round](https://github.com/jolynch/mit-tab/wiki/Running-a-Tournament#entering-results)
+ - [Pairing a round](wiki/Running-a-Tournament#pairing-the-next-round)
  - [Entering results from a round](wiki/Running-a-Tournament#entering-results)
  - [Back-ups](wiki/Running-a-Tournament#backing-up)
  - [Removing teams, judges or rooms]()
