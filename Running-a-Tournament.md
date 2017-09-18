@@ -1,0 +1,1 @@
+This document will cover anything you need to do after all the teams, judges, and rooms are registered and checked in.
