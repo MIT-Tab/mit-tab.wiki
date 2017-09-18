@@ -8,4 +8,7 @@ Preparing for round 1:
  - [Entering scratches](wiki/Before-Round-1#entering-scratches)
  - [Checking in Teams & Judges](wiki/Before-Round-1#judgeteam-check-ins)
 
-[During the tournament]()
+Running your tournament:
+ - [How to pair a round]()
+ - [Back-ups]()
+ - [Removing teams, judges or rooms]()
