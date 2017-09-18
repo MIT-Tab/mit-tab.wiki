@@ -10,5 +10,5 @@ Preparing for round 1:
 
 Running your tournament:
  - [How to pair a round]()
- - [Back-ups]()
+ - [Back-ups](wiki/Running-a-Tournament#backing-up)
  - [Removing teams, judges or rooms]()
