@@ -4,11 +4,11 @@ There are two ways to enter teams, judges, rooms, and debaters: Manually enterin
 
 To import data in bulk: First, navigate to the "File Data Upload" link under the "Admin" section of the navigation menu:
 
-![MIT-Tab Navigation Menu](https://i.imgur.com/0uXbyb1)
+![MIT-Tab Navigation Menu](https://i.imgur.com/0uXbyb1.png)
 
 Then, you should see a page where you can add a file for judges, rooms and teams:
 
-![MIT-Tab Data Import Page](https://i.imgur.com/2VT9nv1)
+![MIT-Tab Data Import Page](https://i.imgur.com/2VT9nv1.png)
 
 You can upload xlsx files through this page to import data in bulk.
 
