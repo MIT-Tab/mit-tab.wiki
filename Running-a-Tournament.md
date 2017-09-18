@@ -47,7 +47,7 @@ Throughout a tournament, you may have to remove a room, drop a team, etc. **It i
 
 To remove a team, simply uncheck the "Checked in" checkbox at the bottom of the team's detail page. Simply re-check this to add them back in
 
-![Removing a team](https://i.imgur.com/a/SpfYb.png)
+![Removing a team](https://i.imgur.com/wTjnlAE.png)
 
 ### Removing a judge
 
