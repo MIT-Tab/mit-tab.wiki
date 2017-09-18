@@ -24,20 +24,9 @@ Here is the format of the .xlsx file:
 
 **NOTE:** Debaters will automatically be created from this sheet, too.
 
-Team's Name
-Team's School. If the team is a hybrid, use the school they're protected from
-Team Seed - "Full", "Half", "Free", or leave blank for Unseeded
-Debater 1 Name - If the team is an ironman, place the debater's info here
-Debater 1 Varsity/Novice - "Novice", "Nov", or "N", to mark debater as novice. Otherwise they will be marked as varsity
-Debater 1 Phone Number - can be blank
-Debater 1 Provider - can be blank
-Debater 2 Name - if ironman, leave blank
-Debater 2 Varsity/Novice
-Debater 2 Phone
-Debater 2 Provider
-
 | Name* | School* (If hybrid, use school whose protection they take) | Seed ("Half", "Full", "Free", or empty) | Debater 1 Name* | Debater 1 Phone Number | Debater 1 Phone Provider | Debater 2 Name* (leave blank for iron-person) | Debater 2 Phone Number | Debater 2 Phone Provider |
 |-------|------------------------------------------------------------|-----------------------------------------|-----------------|------------------------|--------------------------|-----------------------------------------------|------------------------|--------------------------|
+|       |                                                            |                                         |                 |                        |                          |                                               |                        |                          |
 
 ### Judges
 
