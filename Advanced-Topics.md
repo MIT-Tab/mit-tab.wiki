@@ -22,7 +22,9 @@ To run a tournament that has more/less than 5 round, change the value of the `to
 
 ## Dropping a Team with Average Speaks
 
-By default, when teams forfeit, they are given speaks of 0 and ranks of 7. To override this behaviour, create a tab_setting with the key `lenient_late` and the value `1`
+By default, when teams forfeit, they are given speaks of 0 and ranks of 7. To override this behavior, create a tab_setting with the key `lenient_late`. The value of the tab setting is the last round number where the default behavior of a forfeit is average speaks. For example, setting it to `1` would default any forfeits in round 1 to use average speaks. Setting it to `4` would make it the default behavior for rounds 1-4.
+
+To override the default behavior for the round, navigate to the admin interface and click on the "No shows" link. You will now see a list of links formatted as `{Team name} was a no-show for round {round number}`. Find the team and round that you want to override, check/uncheck the "lenient late" option, and click "save".
 
 ## Modifying the Pairing Algorithm
 
