@@ -25,3 +25,21 @@ To run a tournament that has more/less than 5 round, change the value of the `to
 By default, when teams forfeit, they are given speaks of 0 and ranks of 7. To override this behaviour, create a tab_setting with the key `lenient_late` and the value `1`
 
 ## Modifying the Pairing Algorithm
+
+The pairing algorithm uses creates minimum weight maximal matching algorithm to create the round. You can read more about the algorithm used [here](https://www.wikiwand.com/en/Blossom_algorithm). What this means is that the pairing algorithm isn't a list of specific rules. Instead, it generates every possible pairing for the round, gives a score to each pairing, and then selected the pairings with the highest score. Penalties with the highest magnitude are the "worst" penalties. Those with values closer to 0 are less significant.
+
+**Note**: The value of the setting _must_ be negative. Otherwise your pairings will be very bad.
+
+Here are the settings you can create, along with their default values:
+
+| Tab setting name         | Default value | Description                                                                                                                                                |
+|--------------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `power_pairing_multiple` | `-1`          | For each position that the pairing is shifted from the "ideal" power-pairing, it's multiplied by this number                                               |
+| `high_opp_penalty`       | `0`           | One team will have to opp more than `half of the rounds + 1` (e.g. 4 opps at a 5 round tournament)                                                         |
+| `high_gov_penalty`       | `-100`        | One team will have to gov more than `half of the rounds + 1` (e.g. 4 govs at a 5 round tournament)                                                         |
+| `high_high_opp_penalty`  | `-10`         | One team will have to opp more than `half of the rounds + 2` (e.g. 5 opps at a 5 round tournament)                                                         |
+| `same_school_penalty`    | `-1000`       | Both teams are taking protection from the same school                                                                                                      |
+| `hit_pull_up_before`     | `-10000`      | A team who has hit the pull-up already will hit the pull-up again. (Note: Teams that have already been pulled up will never be considered for the pull-up) |
+| `hit_team_before`        | `-100000`     | The two teams in the pairing have already debated each other                                                                                               |
+
+So, if I wanted to change the penalties so that having 4 govs was half as important as it usually is, I'd change the value of `high_gov_penalty` to `-50`. If I wanted to make it not considered at all, I'd change it to `0`.
