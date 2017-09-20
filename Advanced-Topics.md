@@ -6,7 +6,7 @@ For each of the modifications below, you will have to know how to create or modi
 
 You will then be taken to a page titled "Site administration". On that page, click the "Tab settingss" (sic) link. You should now be on a page with the heading "Select tab settings to change" that looks like this:
 
-![Tab Settings list](https://i.imgur.com/a/igN3C.png)
+![Tab Settings list](https://i.imgur.com/UZb2wC1.png)
 
 ### Modifying a tab setting
 
