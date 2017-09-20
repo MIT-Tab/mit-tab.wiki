@@ -17,4 +17,4 @@ Running your tournament:
 Advanced topics:
  - [Running a tournament with more/less than 5 rounds](wiki/Advanced-Topics#running-a-tournament-with-a-non-standard-number-of-rounds)
  - [Modifying the pairing algorithm](wiki/Advanced-Topics#modifying-the-pairing-algorithm)
- - [Dropping teams with average speaks](wiki/Advanced-Topics#dropping-teams-with-average-speaks)
+ - [Dropping teams with average speaks](wiki/Advanced-Topics#dropping-a-team-with-average-speaks)
