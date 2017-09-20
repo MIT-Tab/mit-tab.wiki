@@ -13,3 +13,7 @@ Running your tournament:
  - [Entering results from a round](wiki/Running-a-Tournament#entering-results)
  - [Back-ups](wiki/Running-a-Tournament#backing-up)
  - [Removing teams, judges or rooms](wiki/Running-a-Tournament#removing-teams-rooms-and-judges)
+
+Advanced topics:
+ - [Modifying the pairing algorithm](wiki/Advanced#modifying-the-pairing-algorithm)
+ - [Dropping teams with average speaks](wiki/Advanced#dropping-teams-with-average-speaks)
