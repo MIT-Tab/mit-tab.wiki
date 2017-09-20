@@ -27,15 +27,31 @@ Afterwards, hit the "Assign Judges" button to pair judges into the rounds.
 
 # Backing Up
 
-MIT-TAB supports the concept of "backups" which allow you to create full backups of the state of your tournament at any given moment.  Treat your tournament like a final paper: save early, and save often.  That way if you ever need to restore, you have lots of options.
+MIT-TAB supports the concept of "backups" which allow you to create full backups of the state of your tournament at any given moment. Treat your tournament like a final paper: save early, and save often.
 
-You will automatically get backups before and after each pairing event, labeled with the round number.  If you manually backup a timestamp will be appended to the name so that you can tell which is which. Eventually, we plan to support arbitrary naming, but that is not ready yet.  
+You will automatically get backups before and after each pairing event, labeled with the round number.  If you manually backup a timestamp will be appended to the name so that you can tell which is which. Eventually, we plan to support arbitrary naming, but that is not ready yet.
 
 Use cases:
 
 1. You pair a round but need to re-pair because teams showed up that were checked out, or a bunch of judges shows up late, etc ...
 
 2. If you download the backups it can also serve as a crash prevention system.  If for whatever reason your server goes down, you can start up your tournament on another computer using the downloaded backup file.
+
+### Creating a back-up
+
+1. Under the "Backups" menu in the navigation bar, select "Backup Current"
+2. You will now be redirected to the lists page, where you can see the backup `manual_backup_round_{x}_{timestamp}` file
+3. (Optional) Click on the backup file and click the "Download Backup" copy to have a local version just in case
+
+
+### Restoring from a back-up
+
+1. (Recommended) Create a back-up of your current tournament state using the instructions above, in case you need to access it again.
+2. Under the "Backups" menu, select "View Backups"
+3. Find the back-up you're looking for. Auto-generate back-ups are named clearly. Manually backups have a imestamp at the end of them
+4. Click on the back-up and click "Restore From Backup"
+
+NOTE: You may be logged out after restoring from a back-up. The username/password is still the same.
 
 # Removing Teams, Rooms and Judges
 
