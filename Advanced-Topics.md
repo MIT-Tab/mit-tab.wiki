@@ -22,4 +22,6 @@ To run a tournament that has more/less than 5 round, change the value of the `to
 
 ## Dropping a Team with Average Speaks
 
+By default, when teams forfeit, they are given speaks of 0 and ranks of 7. To override this behaviour, create a tab_setting with the key `lenient_late` and the value `1`
+
 ## Modifying the Pairing Algorithm
