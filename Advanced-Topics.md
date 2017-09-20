@@ -2,11 +2,11 @@ MIT-Tab's TabSetting module allows tournaments to modify the internal logic of h
 
 For each of the modifications below, you will have to know how to create or modify a tab setting. In order to do that, first, navigate to the admin interface in the navigation menu ("Admin" > "Admin Interface")
 
-![Navbar](https://imgur.com/6fZ1PRa)
+![Navbar](https://i.imgur.com/6fZ1PRa.png)
 
 You will then be taken to a page titled "Site administration". On that page, click the "Tab settingss" (sic) link. You should now be on a page with the heading "Select tab settings to change" that looks like this:
 
-![Tab Settings list](https://imgur.com/a/igN3C)
+![Tab Settings list](https://i.imgur.com/a/igN3C.png)
 
 ### Modifying a tab setting
 
