@@ -15,5 +15,6 @@ Running your tournament:
  - [Removing teams, judges or rooms](wiki/Running-a-Tournament#removing-teams-rooms-and-judges)
 
 Advanced topics:
+ - [Running a tournament with more/less than 5 rounds](wiki/Advanced-Topics#running-a-tournament-with-a-non-standard-number-of-rounds)
  - [Modifying the pairing algorithm](wiki/Advanced#modifying-the-pairing-algorithm)
  - [Dropping teams with average speaks](wiki/Advanced#dropping-teams-with-average-speaks)
