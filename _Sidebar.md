@@ -10,6 +10,7 @@ Preparing for round 1:
 
 Running your tournament:
  - [Pairing a round](wiki/Running-a-Tournament#pairing-the-next-round)
+ - [Re-pairing a round](wiki/Running-a-Tournament#repairing-a-round)
  - [Entering results from a round](wiki/Running-a-Tournament#entering-results)
  - [Back-ups](wiki/Running-a-Tournament#backing-up)
  - [Removing teams, judges or rooms](wiki/Running-a-Tournament#removing-teams-rooms-and-judges)
