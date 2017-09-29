@@ -45,3 +45,5 @@ Here are the settings you can create, along with their default values:
 | `hit_team_before`        | `-100000`     | The two teams in the pairing have already debated each other                                                                                               |
 
 So, if I wanted to change the penalties so that having 4 govs was half as important as it usually is, I'd change the value of `high_gov_penalty` to `-50`. If I wanted to make it not considered at all, I'd change it to `0`.
+
+If you would like to prevent seeded teams from getting the bye, set `fair_bye` to `1`
