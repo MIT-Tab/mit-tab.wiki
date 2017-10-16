@@ -63,6 +63,12 @@ The find the back-up to restore from, go to "Backups" > "View Backups" and click
 
 Throughout a tournament, you may have to remove a room, drop a team, etc. There used to be a delete button, but deleting teams/rooms/judges can potentially delete results from rounds that occurred, so that button was removed.
 
+If you want to delete an entry (rather than just checking it out):
+
+1. Reconsider your decision. Why does checking it out not work?
+2. Make sure that the judge/team/room/debater was not paired in to any rounds.
+3. Delete it using the Admin Interface
+
 **NOTE:** You will never have to remove a debater if there is still another debater on the team. Just enter the results as an iron-person round.
 
 ### Removing a team
