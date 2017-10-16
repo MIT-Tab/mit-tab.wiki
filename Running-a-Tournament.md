@@ -61,7 +61,7 @@ The find the back-up to restore from, go to "Backups" > "View Backups" and click
 
 # Removing Teams, Rooms and Judges
 
-Throughout a tournament, you may have to remove a room, drop a team, etc. **It is important to do all of this properly. Deleting judges, rooms, or debaters incorrectly may remove results from rounds with those judges/teams/rooms**.
+Throughout a tournament, you may have to remove a room, drop a team, etc. There used to be a delete button, but deleting teams/rooms/judges can potentially delete results from rounds that occurred, so that button was removed.
 
 **NOTE:** You will never have to remove a debater if there is still another debater on the team. Just enter the results as an iron-person round.
 
