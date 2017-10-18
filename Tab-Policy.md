@@ -110,5 +110,5 @@ MIT-TAB attempts to preserve the following constraints in order of severity.  Th
 5. Team Double adjusted speaks [Who has higher median speaks]
 6. Team Double adjusted ranks [Who has lower median ranks] 
 7. *Head-to-head performance [Who won if/when they debated before in that tournament]*
-8. Opposition strength. [Total number of wins of all opposing teams]
+8. Opposition strength. [Average number of wins of opponents]
 9. Simulated Coin Toss
