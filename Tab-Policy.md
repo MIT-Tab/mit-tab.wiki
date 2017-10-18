@@ -27,7 +27,7 @@ You can find both a copy and paste tab policy for your tournament below, as well
         V. Single-adjusted ranks
         VI. Double-adjusted speaker points
         VII. Double-adjusted ranks
-        VIII. Opposition Strength
+        VIII. Opposition Strength (Opposition wins / Number of opponents)
         IX. Computer-generated coin flip
 
     7. In outrounds, rounds will be paired by seeding. If the teams in an outround have hit during inrounds, their sides are locked; if not, the team which has had more rounds on side Gov including outrounds will be Opp; this is equivalent to normal in round balancing. If both teams have had an equal number of Gov rounds, the winner of a coin flip may decide its side.
