@@ -5,8 +5,8 @@ Setting up your tournament:
  - [MIT-Tab default tab policy](https://github.com/jolynch/mit-tab/wiki/Tab-Policy)
 
 Preparing for round 1:
- - [Entering scratches](wiki/Before-Round-1#entering-scratches)
- - [Checking in Teams & Judges](wiki/Before-Round-1#judgeteam-check-ins)
+ - [Entering scratches](https://github.com/jolynch/mit-tab/wiki/Before-Round-1#entering-scratches)
+ - [Checking in Teams & Judges](https://github.com/jolynch/mit-tab/wiki/Before-Round-1#judgeteam-check-ins)
 
 Running your tournament:
  - [Pairing a round](wiki/Running-a-Tournament#pairing-the-next-round)
