@@ -1,8 +1,8 @@
 [Setting up your server](wiki/Setting-up-your-server)
 
 Setting up your tournament:
- - [Adding teams, rooms, judges, and debaters](wiki/Adding-Teams,-Judges,-Rooms-and-Debaters)
- - [MIT-Tab default tab policy](wiki/Tab-Policy)
+ - [Adding teams, rooms, judges, and debaters](https://github.com/jolynch/mit-tab/wiki/Adding-Teams,-Judges,-Rooms-and-Debaters)
+ - [MIT-Tab default tab policy](https://github.com/jolynch/mit-tab/wiki/Tab-Policy)
 
 Preparing for round 1:
  - [Entering scratches](wiki/Before-Round-1#entering-scratches)
