@@ -12,6 +12,20 @@ You will then be taken to a page titled "Site administration". On that page, cli
 
 To edit a tab setting, click on the one that you want to modify and change the "value" attribute
 
+Here are the default `TabSettings` unrelated to the power-pairing calculations:
+
+| Name                | Default value | Purpose                                                                                                                                                                                                |
+|---------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `cur_round`         | `1`           | Control the current round of the tournament. **Don't modify this**                                                                                                                                     |
+| `tot_rounds`        | `5`           | Number of in-rounds at the tournament                                                                                                                                                                  |
+| `min_speak`         | `0`           | The minimum speaker score allowed to be submitted by the tab staff                                                                                                                                     |
+| `max_speak`         | `50`          | The maximum speaker score allowed to be submitted by the tab staff                                                                                                                                     |
+| `max_eballot_speak` | `35`          | The maximum speaker score allowed to be submitted by an e-ballot Note: This value will be allowed. In other words, if the value is `35`, a 35 does not have to be justified to tab staff but a 36 does |
+| `min_eballot_speak` | `15`          | The minimum speaker score allowed to be submitted by an e-ballot Note: This value will be allowed. In other words, if the value is `15`, a 15 does not have to be justified to tab staff but a 14 does |
+| `lenient_late`      | `0`           | The latest round where people who do not show up are given average speaks instead of speaks of 0 by default. You can manually allow a lenient_late in the admin interface. Docs coming soon.           |
+| `pairing_released`  | `0`           | `1` if the pairings are publicly visible, `0` when they are not                                                                                                                                        |
+| `fair_bye`          | `1`           | `1` if only unseeded teams should be eligible for a first round bye, `0` if all teams should be eligible                                                                                               |
+
 ### Creating a Tab Setting
 
 To create a tab setting, click the "Add tab settings" button in the top right corner of the page. The "key" should be the (case-sensitive) name of the setting, and the "value" should be the desired value for the setting
