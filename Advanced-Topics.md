@@ -12,7 +12,15 @@ You will then be taken to a page titled "Site administration". On that page, cli
 
 To edit a tab setting, click on the one that you want to modify and change the "value" attribute
 
-Here are the default `TabSettings` unrelated to the power-pairing calculations:
+### Creating a Tab Setting
+
+To create a tab setting, click the "Add tab settings" button in the top right corner of the page. The "key" should be the (case-sensitive) name of the setting, and the "value" should be the desired value for the setting
+
+### Default Tab Settings
+
+Here are the default `TabSettings` unrelated to the power-pairing calculations (those related to that can be seen at the bottom of this page.)
+
+Note: Some may already exist on your server, some may not. The code will use these settings if provided regardless of if it showed up in the interface before you created it
 
 | Name                | Default value | Purpose                                                                                                                                                                                                |
 |---------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -25,10 +33,6 @@ Here are the default `TabSettings` unrelated to the power-pairing calculations:
 | `lenient_late`      | `0`           | The latest round where people who do not show up are given average speaks instead of speaks of 0 by default. You can manually allow a lenient_late in the admin interface. Docs coming soon.           |
 | `pairing_released`  | `0`           | `1` if the pairings are publicly visible, `0` when they are not                                                                                                                                        |
 | `fair_bye`          | `1`           | `1` if only unseeded teams should be eligible for a first round bye, `0` if all teams should be eligible                                                                                               |
-
-### Creating a Tab Setting
-
-To create a tab setting, click the "Add tab settings" button in the top right corner of the page. The "key" should be the (case-sensitive) name of the setting, and the "value" should be the desired value for the setting
 
 ## Running a Tournament with a Non-Standard number of rounds
 
