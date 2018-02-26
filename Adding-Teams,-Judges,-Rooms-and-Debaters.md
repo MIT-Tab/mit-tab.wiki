@@ -56,10 +56,11 @@ From the home page, you can add and view all _Schools, Judges, Teams, Debaters, 
 ### Teams
 1. Name - Name of the team, e.g. "Yale A"
 2. School - School that this team should be protected from in pairing. If you are entering a hybrid, select the team that has protection.
-3. Debaters - The debaters on this team, up to two debaters may be chosen and you can add a debater directly (instead of having to enter them separately) using the button to the right of the selection box.  If you select one debater then the program will treat the team as an iron man team.
-4. Seed - The seed of the team, used during the first round pairing.
-5. Checked in - If this box is checked then any rounds you pair will include this team in the pairing. Uncheck this if you want the team to not be paired into the rounds.
-6. Scratch Count - Used for generating a form that allows you to immediately add scratches.  Feel free to put zero and add scratches later (they can be added from either the judge page or the team page at any time).
+3. Hybrid school - For hybrids, the school they are not taking protection from. This will prevent the team from being judged by this school, but not from hitting teams from that school
+4. Debaters - The debaters on this team, up to two debaters may be chosen and you can add a debater directly (instead of having to enter them separately) using the button to the right of the selection box.  If you select one debater then the program will treat the team as an iron man team.
+5. Seed - The seed of the team, used during the first round pairing.
+6. Checked in - If this box is checked then any rounds you pair will include this team in the pairing. Uncheck this if you want the team to not be paired into the rounds.
+7. Scratch Count - Used for generating a form that allows you to immediately add scratches.  Feel free to put zero and add scratches later (they can be added from either the judge page or the team page at any time).
 
 ### Debaters
 1. Name - Name of the debater, e.g. "Matt Smith".
