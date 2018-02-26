@@ -52,7 +52,6 @@ From the home page, you can add and view all _Schools, Judges, Teams, Debaters, 
 1. Name - Name of the judge.
 2. Rank - A number from 0.0 - 99.99 that represents the relative ranking of this judge.  Higher is a "better" judge.
 3. Affiliated Schools - A list of schools that this judge should be unable to judge.  **Use this for team scratches as well as multiple affiliations**
-4. Phone and Provider - Phone number and provider for texting, this isn't really production ready so we just use the phone number field as a way to quickly pull up a judge's information.
 
 ### Teams
 1. Name - Name of the team, e.g. "Yale A"
@@ -64,8 +63,7 @@ From the home page, you can add and view all _Schools, Judges, Teams, Debaters, 
 
 ### Debaters
 1. Name - Name of the debater, e.g. "Matt Smith".
-2. Phone and Provider - Phone number and provider for texting, this isn't really production ready so we just use the phone number field as a way to quickly pull up a debater's information.
-3. Novice status - Varsity or novice, used by the program to determine novice team/debater rankings.
+2. Novice status - Varsity or novice, used by the program to determine novice team/debater rankings.
 
 ### Rooms
 1. Name - Name of the room.
