@@ -24,8 +24,8 @@ Here is the format of the .xlsx file:
 
 **NOTE:** Debaters will automatically be created from this sheet, too.
 
-| Name* | School* (If hybrid, use school whose protection they take) | Seed ("Half", "Full", "Free", or empty) | Debater 1 Name* | Debater 1 Novice Status ("N" or blank) | Debater 2 Name* (leave blank for iron-person) | Debater 2 Novice Status ("N" or blank) |
-|-------|------------------------------------------------------------|-----------------------------------------|-----------------|----------------------------------------|-----------------------------------------------|----------------------------------------|
+| Name* | School* (If hybrid, use school whose protection they take) | Hybrid School (If a hybrid, the school whose protection they don't take) | Seed ("Half", "Full", "Free", or empty) | Debater 1 Name* | Debater 1 Novice Status ("N" or blank) | Debater 2 Name* (leave blank for iron-person) | Debater 2 Novice Status ("N" or blank) |
+|-------|------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------|-----------------|----------------------------------------|-----------------------------------------------|----------------------------------------|
 | |
 
 ### Judges
