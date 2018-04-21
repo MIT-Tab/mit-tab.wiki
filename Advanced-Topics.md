@@ -4,7 +4,7 @@ For each of the modifications below, you will have to know how to create or modi
 
 ![Navbar](https://i.imgur.com/6fZ1PRa.png)
 
-You will then be taken to a page titled "Site administration". On that page, click the "Tab settings" (sic) link. You should now be on a page with the heading "Select tab settings to change" that looks like this:
+You will then be taken to a page titled "Site administration". On that page, click the "Tab settings" link. You should now be on a page with the heading "Select tab settings to change" that looks like this:
 
 ![Tab Settings list](https://i.imgur.com/UZb2wC1.png)
 
