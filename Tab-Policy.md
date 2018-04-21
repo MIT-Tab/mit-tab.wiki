@@ -32,7 +32,7 @@ You can find both a copy and paste tab policy for your tournament below, as well
 
     7. In outrounds, rounds will be paired by seeding. If the teams in an outround have hit during inrounds, their sides are locked; if not, the team which has had more rounds on side Gov including outrounds will be Opp; this is equivalent to normal in round balancing. If both teams have had an equal number of Gov rounds, the winner of a coin flip may decide its side.
 
-    8. All adjudication in outrounds will require an explicit written reason for decision (RFD) from each    judge.
+    8. All adjudication in outrounds will require an explicit written reason for decision (RFD) from each judge.
 
 
 Below is a comprehensive listing of MIT-TAB program's Tab Policy.  Many of these are configurable, especially the constraints within brackets, so if you need something special just let me know.
